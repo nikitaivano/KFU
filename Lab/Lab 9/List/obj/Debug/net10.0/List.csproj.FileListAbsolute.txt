@@ -1,0 +1,16 @@
+D:\ДЗ\Lab\Lab 9\List\bin\Debug\net10.0\List.exe
+D:\ДЗ\Lab\Lab 9\List\bin\Debug\net10.0\List.deps.json
+D:\ДЗ\Lab\Lab 9\List\bin\Debug\net10.0\List.runtimeconfig.json
+D:\ДЗ\Lab\Lab 9\List\bin\Debug\net10.0\List.dll
+D:\ДЗ\Lab\Lab 9\List\bin\Debug\net10.0\List.pdb
+D:\ДЗ\Lab\Lab 9\List\obj\Debug\net10.0\List.GeneratedMSBuildEditorConfig.editorconfig
+D:\ДЗ\Lab\Lab 9\List\obj\Debug\net10.0\List.AssemblyInfoInputs.cache
+D:\ДЗ\Lab\Lab 9\List\obj\Debug\net10.0\List.AssemblyInfo.cs
+D:\ДЗ\Lab\Lab 9\List\obj\Debug\net10.0\List.csproj.CoreCompileInputs.cache
+D:\ДЗ\Lab\Lab 9\List\obj\Debug\net10.0\List.sourcelink.json
+D:\ДЗ\Lab\Lab 9\List\obj\Debug\net10.0\List.dll
+D:\ДЗ\Lab\Lab 9\List\obj\Debug\net10.0\refint\List.dll
+D:\ДЗ\Lab\Lab 9\List\obj\Debug\net10.0\List.pdb
+D:\ДЗ\Lab\Lab 9\List\obj\Debug\net10.0\List.genruntimeconfig.cache
+D:\ДЗ\Lab\Lab 9\List\obj\Debug\net10.0\ref\List.dll
+D:\ДЗ\Lab\Lab 9\List\obj\Debug\net10.0\List.csproj.Up2Date

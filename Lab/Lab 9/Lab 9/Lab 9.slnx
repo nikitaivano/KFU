@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Lab 9.3 throw/Lab 9.3 throw.csproj" />
+  <Project Path="../Lab 9.3 try catch/Lab 9.3 try catch.csproj" />
+  <Project Path="../List/Lab9.1 List.csproj" />
+  <Project Path="Lab 9.csproj" />
+</Solution>
