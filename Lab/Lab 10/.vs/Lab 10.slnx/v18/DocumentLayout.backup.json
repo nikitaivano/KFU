@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0414\u0417\\Lab\\Lab 10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{441DD6D1-40DD-4F05-9494-B9D86AC6B662}|Lab 10.csproj|d:\\\u0434\u0437\\lab\\lab 10\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441DD6D1-40DD-4F05-9494-B9D86AC6B662}|Lab 10.csproj|solutionrelative:calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6867152-7CF5-4B95-AA44-468811B3214E}|..\\QuadraticEquation\\Lab10.Tsets.csproj|d:\\\u0434\u0437\\lab\\quadraticequation\\calculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441DD6D1-40DD-4F05-9494-B9D86AC6B662}|Lab 10.csproj|d:\\\u0434\u0437\\lab\\lab 10\\quadraticequation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441DD6D1-40DD-4F05-9494-B9D86AC6B662}|Lab 10.csproj|solutionrelative:quadraticequation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6867152-7CF5-4B95-AA44-468811B3214E}|..\\QuadraticEquation\\Lab10.Tsets.csproj|d:\\\u0434\u0437\\lab\\quadraticequation\\quadratictests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6867152-7CF5-4B95-AA44-468811B3214E}|..\\QuadraticEquation\\Lab10.Tsets.csproj|d:\\\u0434\u0437\\lab\\quadraticequation\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuadraticEquation.cs",
+              "DocumentMoniker": "D:\\\u0414\u0417\\Lab\\Lab 10\\QuadraticEquation.cs",
+              "RelativeDocumentMoniker": "QuadraticEquation.cs",
+              "ToolTip": "D:\\\u0414\u0417\\Lab\\Lab 10\\QuadraticEquation.cs",
+              "RelativeToolTip": "QuadraticEquation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T14:30:26.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "D:\\\u0414\u0417\\Lab\\Lab 10\\Calculator.cs",
+              "RelativeDocumentMoniker": "Calculator.cs",
+              "ToolTip": "D:\\\u0414\u0417\\Lab\\Lab 10\\Calculator.cs",
+              "RelativeToolTip": "Calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T14:25:28.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CalculatorTests.cs",
+              "DocumentMoniker": "D:\\\u0414\u0417\\Lab\\QuadraticEquation\\CalculatorTests.cs",
+              "RelativeDocumentMoniker": "..\\QuadraticEquation\\CalculatorTests.cs",
+              "ToolTip": "D:\\\u0414\u0417\\Lab\\QuadraticEquation\\CalculatorTests.cs",
+              "RelativeToolTip": "..\\QuadraticEquation\\CalculatorTests.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T14:28:30.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuadraticTests.cs",
+              "DocumentMoniker": "D:\\\u0414\u0417\\Lab\\QuadraticEquation\\QuadraticTests.cs",
+              "RelativeDocumentMoniker": "..\\QuadraticEquation\\QuadraticTests.cs",
+              "ToolTip": "D:\\\u0414\u0417\\Lab\\QuadraticEquation\\QuadraticTests.cs",
+              "RelativeToolTip": "..\\QuadraticEquation\\QuadraticTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T14:32:49.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "D:\\\u0414\u0417\\Lab\\QuadraticEquation\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "..\\QuadraticEquation\\MSTestSettings.cs",
+              "ToolTip": "D:\\\u0414\u0417\\Lab\\QuadraticEquation\\MSTestSettings.cs",
+              "RelativeToolTip": "..\\QuadraticEquation\\MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T14:31:34.254Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
